@@ -85,6 +85,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | [2790-maximum-number-of-groups-with-increasing-length](https://github.com/bego-net/leetcode-/tree/master/2790-maximum-number-of-groups-with-increasing-length) |
 | [2971-find-polygon-with-the-largest-perimeter](https://github.com/bego-net/leetcode-/tree/master/2971-find-polygon-with-the-largest-perimeter) |
 | [3296-minimum-number-of-seconds-to-make-mountain-height-zero](https://github.com/bego-net/leetcode-/tree/master/3296-minimum-number-of-seconds-to-make-mountain-height-zero) |
+| [3785-minimum-swaps-to-avoid-forbidden-values](https://github.com/bego-net/leetcode-/tree/master/3785-minimum-swaps-to-avoid-forbidden-values) |
 | [3875-construct-uniform-parity-array-i](https://github.com/bego-net/leetcode-/tree/master/3875-construct-uniform-parity-array-i) |
 | [4035-maximum-valid-split-positions-i](https://github.com/bego-net/leetcode-/tree/master/4035-maximum-valid-split-positions-i) |
 ## Backtracking
@@ -140,6 +141,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/bego-net/leetcode-/tree/master/1674-minimum-moves-to-make-array-complementary) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/bego-net/leetcode-/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2182-construct-string-with-repeat-limit](https://github.com/bego-net/leetcode-/tree/master/2182-construct-string-with-repeat-limit) |
+| [3785-minimum-swaps-to-avoid-forbidden-values](https://github.com/bego-net/leetcode-/tree/master/3785-minimum-swaps-to-avoid-forbidden-values) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -460,6 +462,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | [2971-find-polygon-with-the-largest-perimeter](https://github.com/bego-net/leetcode-/tree/master/2971-find-polygon-with-the-largest-perimeter) |
 | [3296-minimum-number-of-seconds-to-make-mountain-height-zero](https://github.com/bego-net/leetcode-/tree/master/3296-minimum-number-of-seconds-to-make-mountain-height-zero) |
 | [3628-maximum-number-of-subsequences-after-one-inserting](https://github.com/bego-net/leetcode-/tree/master/3628-maximum-number-of-subsequences-after-one-inserting) |
+| [3785-minimum-swaps-to-avoid-forbidden-values](https://github.com/bego-net/leetcode-/tree/master/3785-minimum-swaps-to-avoid-forbidden-values) |
 ## Design
 |  |
 | ------- |
@@ -690,6 +693,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | ------- |
 | [0169-majority-element](https://github.com/bego-net/leetcode-/tree/master/0169-majority-element) |
 | [2182-construct-string-with-repeat-limit](https://github.com/bego-net/leetcode-/tree/master/2182-construct-string-with-repeat-limit) |
+| [3785-minimum-swaps-to-avoid-forbidden-values](https://github.com/bego-net/leetcode-/tree/master/3785-minimum-swaps-to-avoid-forbidden-values) |
 ## Reservoir Sampling
 |  |
 | ------- |
