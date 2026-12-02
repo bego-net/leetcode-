@@ -72,6 +72,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | [0622-design-circular-queue](https://github.com/bego-net/leetcode-/tree/master/0622-design-circular-queue) |
 | [0648-replace-words](https://github.com/bego-net/leetcode-/tree/master/0648-replace-words) |
 | [0957-prison-cells-after-n-days](https://github.com/bego-net/leetcode-/tree/master/0957-prison-cells-after-n-days) |
+| [1262-greatest-sum-divisible-by-three](https://github.com/bego-net/leetcode-/tree/master/1262-greatest-sum-divisible-by-three) |
 | [1287-element-appearing-more-than-25-in-sorted-array](https://github.com/bego-net/leetcode-/tree/master/1287-element-appearing-more-than-25-in-sorted-array) |
 | [1389-create-target-array-in-the-given-order](https://github.com/bego-net/leetcode-/tree/master/1389-create-target-array-in-the-given-order) |
 | [1403-minimum-subsequence-in-non-increasing-order](https://github.com/bego-net/leetcode-/tree/master/1403-minimum-subsequence-in-non-increasing-order) |
@@ -177,6 +178,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | [0435-non-overlapping-intervals](https://github.com/bego-net/leetcode-/tree/master/0435-non-overlapping-intervals) |
 | [0494-target-sum](https://github.com/bego-net/leetcode-/tree/master/0494-target-sum) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/bego-net/leetcode-/tree/master/0847-shortest-path-visiting-all-nodes) |
+| [1262-greatest-sum-divisible-by-three](https://github.com/bego-net/leetcode-/tree/master/1262-greatest-sum-divisible-by-three) |
 | [3628-maximum-number-of-subsequences-after-one-inserting](https://github.com/bego-net/leetcode-/tree/master/3628-maximum-number-of-subsequences-after-one-inserting) |
 ## Queue
 |  |
@@ -430,6 +432,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | [0389-find-the-difference](https://github.com/bego-net/leetcode-/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/bego-net/leetcode-/tree/master/0414-third-maximum-number) |
 | [0435-non-overlapping-intervals](https://github.com/bego-net/leetcode-/tree/master/0435-non-overlapping-intervals) |
+| [1262-greatest-sum-divisible-by-three](https://github.com/bego-net/leetcode-/tree/master/1262-greatest-sum-divisible-by-three) |
 | [1403-minimum-subsequence-in-non-increasing-order](https://github.com/bego-net/leetcode-/tree/master/1403-minimum-subsequence-in-non-increasing-order) |
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/bego-net/leetcode-/tree/master/2136-earliest-possible-day-of-full-bloom) |
 | [2790-maximum-number-of-groups-with-increasing-length](https://github.com/bego-net/leetcode-/tree/master/2790-maximum-number-of-groups-with-increasing-length) |
@@ -458,6 +461,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | [0397-integer-replacement](https://github.com/bego-net/leetcode-/tree/master/0397-integer-replacement) |
 | [0435-non-overlapping-intervals](https://github.com/bego-net/leetcode-/tree/master/0435-non-overlapping-intervals) |
 | [0765-couples-holding-hands](https://github.com/bego-net/leetcode-/tree/master/0765-couples-holding-hands) |
+| [1262-greatest-sum-divisible-by-three](https://github.com/bego-net/leetcode-/tree/master/1262-greatest-sum-divisible-by-three) |
 | [1403-minimum-subsequence-in-non-increasing-order](https://github.com/bego-net/leetcode-/tree/master/1403-minimum-subsequence-in-non-increasing-order) |
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/bego-net/leetcode-/tree/master/2136-earliest-possible-day-of-full-bloom) |
 | [2182-construct-string-with-repeat-limit](https://github.com/bego-net/leetcode-/tree/master/2182-construct-string-with-repeat-limit) |
