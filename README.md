@@ -105,6 +105,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | [0401-binary-watch](https://github.com/bego-net/leetcode-/tree/master/0401-binary-watch) |
 | [0494-target-sum](https://github.com/bego-net/leetcode-/tree/master/0494-target-sum) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/bego-net/leetcode-/tree/master/1863-sum-of-all-subset-xor-totals) |
+| [2767-partition-string-into-minimum-beautiful-substrings](https://github.com/bego-net/leetcode-/tree/master/2767-partition-string-into-minimum-beautiful-substrings) |
 ## Hash Table
 |  |
 | ------- |
@@ -143,6 +144,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/bego-net/leetcode-/tree/master/1674-minimum-moves-to-make-array-complementary) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/bego-net/leetcode-/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2182-construct-string-with-repeat-limit](https://github.com/bego-net/leetcode-/tree/master/2182-construct-string-with-repeat-limit) |
+| [2767-partition-string-into-minimum-beautiful-substrings](https://github.com/bego-net/leetcode-/tree/master/2767-partition-string-into-minimum-beautiful-substrings) |
 | [3785-minimum-swaps-to-avoid-forbidden-values](https://github.com/bego-net/leetcode-/tree/master/3785-minimum-swaps-to-avoid-forbidden-values) |
 ## Dynamic Programming
 |  |
@@ -179,6 +181,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | [0494-target-sum](https://github.com/bego-net/leetcode-/tree/master/0494-target-sum) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/bego-net/leetcode-/tree/master/0847-shortest-path-visiting-all-nodes) |
 | [1262-greatest-sum-divisible-by-three](https://github.com/bego-net/leetcode-/tree/master/1262-greatest-sum-divisible-by-three) |
+| [2767-partition-string-into-minimum-beautiful-substrings](https://github.com/bego-net/leetcode-/tree/master/2767-partition-string-into-minimum-beautiful-substrings) |
 | [3628-maximum-number-of-subsequences-after-one-inserting](https://github.com/bego-net/leetcode-/tree/master/3628-maximum-number-of-subsequences-after-one-inserting) |
 ## Queue
 |  |
@@ -257,6 +260,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | [1832-check-if-the-sentence-is-pangram](https://github.com/bego-net/leetcode-/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2182-construct-string-with-repeat-limit](https://github.com/bego-net/leetcode-/tree/master/2182-construct-string-with-repeat-limit) |
 | [2381-shifting-letters-ii](https://github.com/bego-net/leetcode-/tree/master/2381-shifting-letters-ii) |
+| [2767-partition-string-into-minimum-beautiful-substrings](https://github.com/bego-net/leetcode-/tree/master/2767-partition-string-into-minimum-beautiful-substrings) |
 | [3628-maximum-number-of-subsequences-after-one-inserting](https://github.com/bego-net/leetcode-/tree/master/3628-maximum-number-of-subsequences-after-one-inserting) |
 ## Stack
 |  |
