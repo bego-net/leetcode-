@@ -62,6 +62,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | [0396-rotate-function](https://github.com/bego-net/leetcode-/tree/master/0396-rotate-function) |
 | [0399-evaluate-division](https://github.com/bego-net/leetcode-/tree/master/0399-evaluate-division) |
 | [0414-third-maximum-number](https://github.com/bego-net/leetcode-/tree/master/0414-third-maximum-number) |
+| [0427-construct-quad-tree](https://github.com/bego-net/leetcode-/tree/master/0427-construct-quad-tree) |
 | [0435-non-overlapping-intervals](https://github.com/bego-net/leetcode-/tree/master/0435-non-overlapping-intervals) |
 | [0494-target-sum](https://github.com/bego-net/leetcode-/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/bego-net/leetcode-/tree/master/0496-next-greater-element-i) |
@@ -292,6 +293,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | [0240-search-a-2d-matrix-ii](https://github.com/bego-net/leetcode-/tree/master/0240-search-a-2d-matrix-ii) |
 | [0289-game-of-life](https://github.com/bego-net/leetcode-/tree/master/0289-game-of-life) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/bego-net/leetcode-/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0427-construct-quad-tree](https://github.com/bego-net/leetcode-/tree/master/0427-construct-quad-tree) |
 | [0498-diagonal-traverse](https://github.com/bego-net/leetcode-/tree/master/0498-diagonal-traverse) |
 ## Monotonic Stack
 |  |
@@ -393,6 +395,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | [0218-the-skyline-problem](https://github.com/bego-net/leetcode-/tree/master/0218-the-skyline-problem) |
 | [0240-search-a-2d-matrix-ii](https://github.com/bego-net/leetcode-/tree/master/0240-search-a-2d-matrix-ii) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/bego-net/leetcode-/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
+| [0427-construct-quad-tree](https://github.com/bego-net/leetcode-/tree/master/0427-construct-quad-tree) |
 ## Two Pointers
 |  |
 | ------- |
@@ -597,6 +600,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/bego-net/leetcode-/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0337-house-robber-iii](https://github.com/bego-net/leetcode-/tree/master/0337-house-robber-iii) |
 | [0404-sum-of-left-leaves](https://github.com/bego-net/leetcode-/tree/master/0404-sum-of-left-leaves) |
+| [0427-construct-quad-tree](https://github.com/bego-net/leetcode-/tree/master/0427-construct-quad-tree) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/bego-net/leetcode-/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0897-increasing-order-search-tree](https://github.com/bego-net/leetcode-/tree/master/0897-increasing-order-search-tree) |
 ## Binary Tree
