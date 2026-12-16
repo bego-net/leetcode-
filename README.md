@@ -81,6 +81,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | [1656-design-an-ordered-stream](https://github.com/bego-net/leetcode-/tree/master/1656-design-an-ordered-stream) |
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/bego-net/leetcode-/tree/master/1674-minimum-moves-to-make-array-complementary) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/bego-net/leetcode-/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [1749-maximum-absolute-sum-of-any-subarray](https://github.com/bego-net/leetcode-/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1793-maximum-score-of-a-good-subarray](https://github.com/bego-net/leetcode-/tree/master/1793-maximum-score-of-a-good-subarray) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/bego-net/leetcode-/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/bego-net/leetcode-/tree/master/2136-earliest-possible-day-of-full-bloom) |
@@ -182,6 +183,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | [0494-target-sum](https://github.com/bego-net/leetcode-/tree/master/0494-target-sum) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/bego-net/leetcode-/tree/master/0847-shortest-path-visiting-all-nodes) |
 | [1262-greatest-sum-divisible-by-three](https://github.com/bego-net/leetcode-/tree/master/1262-greatest-sum-divisible-by-three) |
+| [1749-maximum-absolute-sum-of-any-subarray](https://github.com/bego-net/leetcode-/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [2767-partition-string-into-minimum-beautiful-substrings](https://github.com/bego-net/leetcode-/tree/master/2767-partition-string-into-minimum-beautiful-substrings) |
 | [3628-maximum-number-of-subsequences-after-one-inserting](https://github.com/bego-net/leetcode-/tree/master/3628-maximum-number-of-subsequences-after-one-inserting) |
 ## Queue
