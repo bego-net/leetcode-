@@ -88,6 +88,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | [2381-shifting-letters-ii](https://github.com/bego-net/leetcode-/tree/master/2381-shifting-letters-ii) |
 | [2790-maximum-number-of-groups-with-increasing-length](https://github.com/bego-net/leetcode-/tree/master/2790-maximum-number-of-groups-with-increasing-length) |
 | [2971-find-polygon-with-the-largest-perimeter](https://github.com/bego-net/leetcode-/tree/master/2971-find-polygon-with-the-largest-perimeter) |
+| [3185-count-pairs-that-form-a-complete-day-ii](https://github.com/bego-net/leetcode-/tree/master/3185-count-pairs-that-form-a-complete-day-ii) |
 | [3296-minimum-number-of-seconds-to-make-mountain-height-zero](https://github.com/bego-net/leetcode-/tree/master/3296-minimum-number-of-seconds-to-make-mountain-height-zero) |
 | [3785-minimum-swaps-to-avoid-forbidden-values](https://github.com/bego-net/leetcode-/tree/master/3785-minimum-swaps-to-avoid-forbidden-values) |
 | [3875-construct-uniform-parity-array-i](https://github.com/bego-net/leetcode-/tree/master/3875-construct-uniform-parity-array-i) |
@@ -147,6 +148,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | [1832-check-if-the-sentence-is-pangram](https://github.com/bego-net/leetcode-/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2182-construct-string-with-repeat-limit](https://github.com/bego-net/leetcode-/tree/master/2182-construct-string-with-repeat-limit) |
 | [2767-partition-string-into-minimum-beautiful-substrings](https://github.com/bego-net/leetcode-/tree/master/2767-partition-string-into-minimum-beautiful-substrings) |
+| [3185-count-pairs-that-form-a-complete-day-ii](https://github.com/bego-net/leetcode-/tree/master/3185-count-pairs-that-form-a-complete-day-ii) |
 | [3785-minimum-swaps-to-avoid-forbidden-values](https://github.com/bego-net/leetcode-/tree/master/3785-minimum-swaps-to-avoid-forbidden-values) |
 ## Dynamic Programming
 |  |
@@ -710,6 +712,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | ------- |
 | [0169-majority-element](https://github.com/bego-net/leetcode-/tree/master/0169-majority-element) |
 | [2182-construct-string-with-repeat-limit](https://github.com/bego-net/leetcode-/tree/master/2182-construct-string-with-repeat-limit) |
+| [3185-count-pairs-that-form-a-complete-day-ii](https://github.com/bego-net/leetcode-/tree/master/3185-count-pairs-that-form-a-complete-day-ii) |
 | [3785-minimum-swaps-to-avoid-forbidden-values](https://github.com/bego-net/leetcode-/tree/master/3785-minimum-swaps-to-avoid-forbidden-values) |
 ## Reservoir Sampling
 |  |
