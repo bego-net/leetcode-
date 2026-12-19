@@ -17,6 +17,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | [0041-first-missing-positive](https://github.com/bego-net/leetcode-/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/bego-net/leetcode-/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/bego-net/leetcode-/tree/master/0046-permutations) |
+| [0048-rotate-image](https://github.com/bego-net/leetcode-/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/bego-net/leetcode-/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/bego-net/leetcode-/tree/master/0051-n-queens) |
 | [0073-set-matrix-zeroes](https://github.com/bego-net/leetcode-/tree/master/0073-set-matrix-zeroes) |
@@ -290,6 +291,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/bego-net/leetcode-/tree/master/0037-sudoku-solver) |
+| [0048-rotate-image](https://github.com/bego-net/leetcode-/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/bego-net/leetcode-/tree/master/0073-set-matrix-zeroes) |
 | [0085-maximal-rectangle](https://github.com/bego-net/leetcode-/tree/master/0085-maximal-rectangle) |
 | [0200-number-of-islands](https://github.com/bego-net/leetcode-/tree/master/0200-number-of-islands) |
@@ -342,6 +344,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | ------- |
 | [0007-reverse-integer](https://github.com/bego-net/leetcode-/tree/master/0007-reverse-integer) |
 | [0012-integer-to-roman](https://github.com/bego-net/leetcode-/tree/master/0012-integer-to-roman) |
+| [0048-rotate-image](https://github.com/bego-net/leetcode-/tree/master/0048-rotate-image) |
 | [0067-add-binary](https://github.com/bego-net/leetcode-/tree/master/0067-add-binary) |
 | [0149-max-points-on-a-line](https://github.com/bego-net/leetcode-/tree/master/0149-max-points-on-a-line) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/bego-net/leetcode-/tree/master/0150-evaluate-reverse-polish-notation) |
