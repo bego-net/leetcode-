@@ -262,6 +262,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | [0500-keyboard-row](https://github.com/bego-net/leetcode-/tree/master/0500-keyboard-row) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/bego-net/leetcode-/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0648-replace-words](https://github.com/bego-net/leetcode-/tree/master/0648-replace-words) |
+| [1061-lexicographically-smallest-equivalent-string](https://github.com/bego-net/leetcode-/tree/master/1061-lexicographically-smallest-equivalent-string) |
 | [1598-crawler-log-folder](https://github.com/bego-net/leetcode-/tree/master/1598-crawler-log-folder) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/bego-net/leetcode-/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2182-construct-string-with-repeat-limit](https://github.com/bego-net/leetcode-/tree/master/2182-construct-string-with-repeat-limit) |
@@ -542,6 +543,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | [0200-number-of-islands](https://github.com/bego-net/leetcode-/tree/master/0200-number-of-islands) |
 | [0399-evaluate-division](https://github.com/bego-net/leetcode-/tree/master/0399-evaluate-division) |
 | [0765-couples-holding-hands](https://github.com/bego-net/leetcode-/tree/master/0765-couples-holding-hands) |
+| [1061-lexicographically-smallest-equivalent-string](https://github.com/bego-net/leetcode-/tree/master/1061-lexicographically-smallest-equivalent-string) |
 ## Simulation
 |  |
 | ------- |
