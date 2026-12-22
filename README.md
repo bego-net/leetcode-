@@ -88,6 +88,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/bego-net/leetcode-/tree/master/2136-earliest-possible-day-of-full-bloom) |
 | [2381-shifting-letters-ii](https://github.com/bego-net/leetcode-/tree/master/2381-shifting-letters-ii) |
 | [2790-maximum-number-of-groups-with-increasing-length](https://github.com/bego-net/leetcode-/tree/master/2790-maximum-number-of-groups-with-increasing-length) |
+| [2952-minimum-number-of-coins-to-be-added](https://github.com/bego-net/leetcode-/tree/master/2952-minimum-number-of-coins-to-be-added) |
 | [2971-find-polygon-with-the-largest-perimeter](https://github.com/bego-net/leetcode-/tree/master/2971-find-polygon-with-the-largest-perimeter) |
 | [3185-count-pairs-that-form-a-complete-day-ii](https://github.com/bego-net/leetcode-/tree/master/3185-count-pairs-that-form-a-complete-day-ii) |
 | [3296-minimum-number-of-seconds-to-make-mountain-height-zero](https://github.com/bego-net/leetcode-/tree/master/3296-minimum-number-of-seconds-to-make-mountain-height-zero) |
@@ -451,6 +452,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | [1403-minimum-subsequence-in-non-increasing-order](https://github.com/bego-net/leetcode-/tree/master/1403-minimum-subsequence-in-non-increasing-order) |
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/bego-net/leetcode-/tree/master/2136-earliest-possible-day-of-full-bloom) |
 | [2790-maximum-number-of-groups-with-increasing-length](https://github.com/bego-net/leetcode-/tree/master/2790-maximum-number-of-groups-with-increasing-length) |
+| [2952-minimum-number-of-coins-to-be-added](https://github.com/bego-net/leetcode-/tree/master/2952-minimum-number-of-coins-to-be-added) |
 | [2971-find-polygon-with-the-largest-perimeter](https://github.com/bego-net/leetcode-/tree/master/2971-find-polygon-with-the-largest-perimeter) |
 ## Recursion
 |  |
@@ -481,6 +483,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/bego-net/leetcode-/tree/master/2136-earliest-possible-day-of-full-bloom) |
 | [2182-construct-string-with-repeat-limit](https://github.com/bego-net/leetcode-/tree/master/2182-construct-string-with-repeat-limit) |
 | [2790-maximum-number-of-groups-with-increasing-length](https://github.com/bego-net/leetcode-/tree/master/2790-maximum-number-of-groups-with-increasing-length) |
+| [2952-minimum-number-of-coins-to-be-added](https://github.com/bego-net/leetcode-/tree/master/2952-minimum-number-of-coins-to-be-added) |
 | [2971-find-polygon-with-the-largest-perimeter](https://github.com/bego-net/leetcode-/tree/master/2971-find-polygon-with-the-largest-perimeter) |
 | [3296-minimum-number-of-seconds-to-make-mountain-height-zero](https://github.com/bego-net/leetcode-/tree/master/3296-minimum-number-of-seconds-to-make-mountain-height-zero) |
 | [3628-maximum-number-of-subsequences-after-one-inserting](https://github.com/bego-net/leetcode-/tree/master/3628-maximum-number-of-subsequences-after-one-inserting) |
