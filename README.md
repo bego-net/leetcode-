@@ -88,6 +88,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | [1863-sum-of-all-subset-xor-totals](https://github.com/bego-net/leetcode-/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/bego-net/leetcode-/tree/master/2136-earliest-possible-day-of-full-bloom) |
 | [2381-shifting-letters-ii](https://github.com/bego-net/leetcode-/tree/master/2381-shifting-letters-ii) |
+| [2594-minimum-time-to-repair-cars](https://github.com/bego-net/leetcode-/tree/master/2594-minimum-time-to-repair-cars) |
 | [2790-maximum-number-of-groups-with-increasing-length](https://github.com/bego-net/leetcode-/tree/master/2790-maximum-number-of-groups-with-increasing-length) |
 | [2952-minimum-number-of-coins-to-be-added](https://github.com/bego-net/leetcode-/tree/master/2952-minimum-number-of-coins-to-be-added) |
 | [2971-find-polygon-with-the-largest-perimeter](https://github.com/bego-net/leetcode-/tree/master/2971-find-polygon-with-the-largest-perimeter) |
@@ -330,6 +331,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/bego-net/leetcode-/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/bego-net/leetcode-/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 | [1793-maximum-score-of-a-good-subarray](https://github.com/bego-net/leetcode-/tree/master/1793-maximum-score-of-a-good-subarray) |
+| [2594-minimum-time-to-repair-cars](https://github.com/bego-net/leetcode-/tree/master/2594-minimum-time-to-repair-cars) |
 | [2790-maximum-number-of-groups-with-increasing-length](https://github.com/bego-net/leetcode-/tree/master/2790-maximum-number-of-groups-with-increasing-length) |
 | [3296-minimum-number-of-seconds-to-make-mountain-height-zero](https://github.com/bego-net/leetcode-/tree/master/3296-minimum-number-of-seconds-to-make-mountain-height-zero) |
 ## Database
