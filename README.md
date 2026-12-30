@@ -192,6 +192,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | [1262-greatest-sum-divisible-by-three](https://github.com/bego-net/leetcode-/tree/master/1262-greatest-sum-divisible-by-three) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/bego-net/leetcode-/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [2767-partition-string-into-minimum-beautiful-substrings](https://github.com/bego-net/leetcode-/tree/master/2767-partition-string-into-minimum-beautiful-substrings) |
+| [3333-find-the-original-typed-string-ii](https://github.com/bego-net/leetcode-/tree/master/3333-find-the-original-typed-string-ii) |
 | [3628-maximum-number-of-subsequences-after-one-inserting](https://github.com/bego-net/leetcode-/tree/master/3628-maximum-number-of-subsequences-after-one-inserting) |
 ## Queue
 |  |
@@ -272,6 +273,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | [2182-construct-string-with-repeat-limit](https://github.com/bego-net/leetcode-/tree/master/2182-construct-string-with-repeat-limit) |
 | [2381-shifting-letters-ii](https://github.com/bego-net/leetcode-/tree/master/2381-shifting-letters-ii) |
 | [2767-partition-string-into-minimum-beautiful-substrings](https://github.com/bego-net/leetcode-/tree/master/2767-partition-string-into-minimum-beautiful-substrings) |
+| [3333-find-the-original-typed-string-ii](https://github.com/bego-net/leetcode-/tree/master/3333-find-the-original-typed-string-ii) |
 | [3628-maximum-number-of-subsequences-after-one-inserting](https://github.com/bego-net/leetcode-/tree/master/3628-maximum-number-of-subsequences-after-one-inserting) |
 ## Stack
 |  |
@@ -592,6 +594,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/bego-net/leetcode-/tree/master/1674-minimum-moves-to-make-array-complementary) |
 | [2381-shifting-letters-ii](https://github.com/bego-net/leetcode-/tree/master/2381-shifting-letters-ii) |
 | [2971-find-polygon-with-the-largest-perimeter](https://github.com/bego-net/leetcode-/tree/master/2971-find-polygon-with-the-largest-perimeter) |
+| [3333-find-the-original-typed-string-ii](https://github.com/bego-net/leetcode-/tree/master/3333-find-the-original-typed-string-ii) |
 | [3628-maximum-number-of-subsequences-after-one-inserting](https://github.com/bego-net/leetcode-/tree/master/3628-maximum-number-of-subsequences-after-one-inserting) |
 ## Geometry
 |  |
