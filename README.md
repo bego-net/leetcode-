@@ -94,6 +94,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | [2971-find-polygon-with-the-largest-perimeter](https://github.com/bego-net/leetcode-/tree/master/2971-find-polygon-with-the-largest-perimeter) |
 | [3185-count-pairs-that-form-a-complete-day-ii](https://github.com/bego-net/leetcode-/tree/master/3185-count-pairs-that-form-a-complete-day-ii) |
 | [3296-minimum-number-of-seconds-to-make-mountain-height-zero](https://github.com/bego-net/leetcode-/tree/master/3296-minimum-number-of-seconds-to-make-mountain-height-zero) |
+| [3776-minimum-moves-to-balance-circular-array](https://github.com/bego-net/leetcode-/tree/master/3776-minimum-moves-to-balance-circular-array) |
 | [3785-minimum-swaps-to-avoid-forbidden-values](https://github.com/bego-net/leetcode-/tree/master/3785-minimum-swaps-to-avoid-forbidden-values) |
 | [3875-construct-uniform-parity-array-i](https://github.com/bego-net/leetcode-/tree/master/3875-construct-uniform-parity-array-i) |
 | [4035-maximum-valid-split-positions-i](https://github.com/bego-net/leetcode-/tree/master/4035-maximum-valid-split-positions-i) |
@@ -462,6 +463,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | [2790-maximum-number-of-groups-with-increasing-length](https://github.com/bego-net/leetcode-/tree/master/2790-maximum-number-of-groups-with-increasing-length) |
 | [2952-minimum-number-of-coins-to-be-added](https://github.com/bego-net/leetcode-/tree/master/2952-minimum-number-of-coins-to-be-added) |
 | [2971-find-polygon-with-the-largest-perimeter](https://github.com/bego-net/leetcode-/tree/master/2971-find-polygon-with-the-largest-perimeter) |
+| [3776-minimum-moves-to-balance-circular-array](https://github.com/bego-net/leetcode-/tree/master/3776-minimum-moves-to-balance-circular-array) |
 ## Recursion
 |  |
 | ------- |
@@ -495,6 +497,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | [2971-find-polygon-with-the-largest-perimeter](https://github.com/bego-net/leetcode-/tree/master/2971-find-polygon-with-the-largest-perimeter) |
 | [3296-minimum-number-of-seconds-to-make-mountain-height-zero](https://github.com/bego-net/leetcode-/tree/master/3296-minimum-number-of-seconds-to-make-mountain-height-zero) |
 | [3628-maximum-number-of-subsequences-after-one-inserting](https://github.com/bego-net/leetcode-/tree/master/3628-maximum-number-of-subsequences-after-one-inserting) |
+| [3776-minimum-moves-to-balance-circular-array](https://github.com/bego-net/leetcode-/tree/master/3776-minimum-moves-to-balance-circular-array) |
 | [3785-minimum-swaps-to-avoid-forbidden-values](https://github.com/bego-net/leetcode-/tree/master/3785-minimum-swaps-to-avoid-forbidden-values) |
 ## Design
 |  |
