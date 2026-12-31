@@ -534,6 +534,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | [0404-sum-of-left-leaves](https://github.com/bego-net/leetcode-/tree/master/0404-sum-of-left-leaves) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/bego-net/leetcode-/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0765-couples-holding-hands](https://github.com/bego-net/leetcode-/tree/master/0765-couples-holding-hands) |
+| [0886-possible-bipartition](https://github.com/bego-net/leetcode-/tree/master/0886-possible-bipartition) |
 | [0897-increasing-order-search-tree](https://github.com/bego-net/leetcode-/tree/master/0897-increasing-order-search-tree) |
 ## Breadth-First Search
 |  |
@@ -551,12 +552,14 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | [0515-find-largest-value-in-each-tree-row](https://github.com/bego-net/leetcode-/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0765-couples-holding-hands](https://github.com/bego-net/leetcode-/tree/master/0765-couples-holding-hands) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/bego-net/leetcode-/tree/master/0847-shortest-path-visiting-all-nodes) |
+| [0886-possible-bipartition](https://github.com/bego-net/leetcode-/tree/master/0886-possible-bipartition) |
 ## Union-Find
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/bego-net/leetcode-/tree/master/0200-number-of-islands) |
 | [0399-evaluate-division](https://github.com/bego-net/leetcode-/tree/master/0399-evaluate-division) |
 | [0765-couples-holding-hands](https://github.com/bego-net/leetcode-/tree/master/0765-couples-holding-hands) |
+| [0886-possible-bipartition](https://github.com/bego-net/leetcode-/tree/master/0886-possible-bipartition) |
 | [1061-lexicographically-smallest-equivalent-string](https://github.com/bego-net/leetcode-/tree/master/1061-lexicographically-smallest-equivalent-string) |
 ## Simulation
 |  |
@@ -579,6 +582,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | [0399-evaluate-division](https://github.com/bego-net/leetcode-/tree/master/0399-evaluate-division) |
 | [0765-couples-holding-hands](https://github.com/bego-net/leetcode-/tree/master/0765-couples-holding-hands) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/bego-net/leetcode-/tree/master/0847-shortest-path-visiting-all-nodes) |
+| [0886-possible-bipartition](https://github.com/bego-net/leetcode-/tree/master/0886-possible-bipartition) |
 ## Topological Sort
 |  |
 | ------- |
@@ -785,4 +789,12 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 |  |
 | ------- |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/bego-net/leetcode-/tree/master/1863-sum-of-all-subset-xor-totals) |
+## Graph Coloring
+|  |
+| ------- |
+| [0886-possible-bipartition](https://github.com/bego-net/leetcode-/tree/master/0886-possible-bipartition) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0886-possible-bipartition](https://github.com/bego-net/leetcode-/tree/master/0886-possible-bipartition) |
 <!---LeetCode Topics End-->
