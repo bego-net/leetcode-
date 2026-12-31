@@ -163,6 +163,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | [0044-wildcard-matching](https://github.com/bego-net/leetcode-/tree/master/0044-wildcard-matching) |
 | [0072-edit-distance](https://github.com/bego-net/leetcode-/tree/master/0072-edit-distance) |
 | [0085-maximal-rectangle](https://github.com/bego-net/leetcode-/tree/master/0085-maximal-rectangle) |
+| [0087-scramble-string](https://github.com/bego-net/leetcode-/tree/master/0087-scramble-string) |
 | [0091-decode-ways](https://github.com/bego-net/leetcode-/tree/master/0091-decode-ways) |
 | [0095-unique-binary-search-trees-ii](https://github.com/bego-net/leetcode-/tree/master/0095-unique-binary-search-trees-ii) |
 | [0115-distinct-subsequences](https://github.com/bego-net/leetcode-/tree/master/0115-distinct-subsequences) |
@@ -236,6 +237,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | [0065-valid-number](https://github.com/bego-net/leetcode-/tree/master/0065-valid-number) |
 | [0067-add-binary](https://github.com/bego-net/leetcode-/tree/master/0067-add-binary) |
 | [0072-edit-distance](https://github.com/bego-net/leetcode-/tree/master/0072-edit-distance) |
+| [0087-scramble-string](https://github.com/bego-net/leetcode-/tree/master/0087-scramble-string) |
 | [0091-decode-ways](https://github.com/bego-net/leetcode-/tree/master/0091-decode-ways) |
 | [0115-distinct-subsequences](https://github.com/bego-net/leetcode-/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/bego-net/leetcode-/tree/master/0125-valid-palindrome) |
