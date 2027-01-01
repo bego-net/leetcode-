@@ -96,6 +96,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | [3296-minimum-number-of-seconds-to-make-mountain-height-zero](https://github.com/bego-net/leetcode-/tree/master/3296-minimum-number-of-seconds-to-make-mountain-height-zero) |
 | [3776-minimum-moves-to-balance-circular-array](https://github.com/bego-net/leetcode-/tree/master/3776-minimum-moves-to-balance-circular-array) |
 | [3785-minimum-swaps-to-avoid-forbidden-values](https://github.com/bego-net/leetcode-/tree/master/3785-minimum-swaps-to-avoid-forbidden-values) |
+| [3839-number-of-prefix-connected-groups](https://github.com/bego-net/leetcode-/tree/master/3839-number-of-prefix-connected-groups) |
 | [3875-construct-uniform-parity-array-i](https://github.com/bego-net/leetcode-/tree/master/3875-construct-uniform-parity-array-i) |
 | [4035-maximum-valid-split-positions-i](https://github.com/bego-net/leetcode-/tree/master/4035-maximum-valid-split-positions-i) |
 ## Backtracking
@@ -155,6 +156,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | [2767-partition-string-into-minimum-beautiful-substrings](https://github.com/bego-net/leetcode-/tree/master/2767-partition-string-into-minimum-beautiful-substrings) |
 | [3185-count-pairs-that-form-a-complete-day-ii](https://github.com/bego-net/leetcode-/tree/master/3185-count-pairs-that-form-a-complete-day-ii) |
 | [3785-minimum-swaps-to-avoid-forbidden-values](https://github.com/bego-net/leetcode-/tree/master/3785-minimum-swaps-to-avoid-forbidden-values) |
+| [3839-number-of-prefix-connected-groups](https://github.com/bego-net/leetcode-/tree/master/3839-number-of-prefix-connected-groups) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -278,6 +280,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | [2767-partition-string-into-minimum-beautiful-substrings](https://github.com/bego-net/leetcode-/tree/master/2767-partition-string-into-minimum-beautiful-substrings) |
 | [3333-find-the-original-typed-string-ii](https://github.com/bego-net/leetcode-/tree/master/3333-find-the-original-typed-string-ii) |
 | [3628-maximum-number-of-subsequences-after-one-inserting](https://github.com/bego-net/leetcode-/tree/master/3628-maximum-number-of-subsequences-after-one-inserting) |
+| [3839-number-of-prefix-connected-groups](https://github.com/bego-net/leetcode-/tree/master/3839-number-of-prefix-connected-groups) |
 ## Stack
 |  |
 | ------- |
@@ -738,6 +741,7 @@ This repository contains my LeetCode problem solutions, written in Python. It in
 | [2182-construct-string-with-repeat-limit](https://github.com/bego-net/leetcode-/tree/master/2182-construct-string-with-repeat-limit) |
 | [3185-count-pairs-that-form-a-complete-day-ii](https://github.com/bego-net/leetcode-/tree/master/3185-count-pairs-that-form-a-complete-day-ii) |
 | [3785-minimum-swaps-to-avoid-forbidden-values](https://github.com/bego-net/leetcode-/tree/master/3785-minimum-swaps-to-avoid-forbidden-values) |
+| [3839-number-of-prefix-connected-groups](https://github.com/bego-net/leetcode-/tree/master/3839-number-of-prefix-connected-groups) |
 ## Reservoir Sampling
 |  |
 | ------- |
